@@ -1,0 +1,21 @@
+{
+  "name": "asignacion-mongo",
+  "version": "1.0.0",
+  "description": "Practica de MongoDB desarrollando un Modulo con un CRUD basico de operaciones",
+  "license": "ISC",
+  "author": "Wogcas",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test-connection": "node test-connection.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "mongodb": "^6.20.0",
+    "mongoose": "^8.19.0",
+    "readline-sync": "^1.4.10"
+  }
+}
